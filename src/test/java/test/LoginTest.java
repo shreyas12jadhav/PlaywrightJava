@@ -13,7 +13,7 @@ public class LoginTest extends BaseTest {
        LoginPage loginPage = new LoginPage(page);
  
         test.info("Navigating to login page");
-        loginPage.navigate();
+        loginPage.navigate() ;
         loginPage.enterValidUsernameAndPassword("Admin", "admin123");
         
     }
